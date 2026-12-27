@@ -7,6 +7,7 @@ export const Footer = () => (
     <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; margin-top: 48px">
       <a href="/" class="w-link" aria-label="Halfsun home page"><Logo size={36} /></a>
       <nav aria-label="Footer" style="display: flex; flex-wrap: wrap; gap: 0 24px">
+        <a class="w-link" href="/support/">Help and support</a>
         <a class="w-link" href="/privacy/">Privacy policy</a>
         <a class="w-link" href="/terms/">Terms and conditions</a>
         <a class="w-link" href="mailto:halfsun@asteriskcollective.co.uk">Contact</a>
