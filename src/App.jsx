@@ -249,6 +249,7 @@ export class App extends Component {
         <div class="w-glints" aria-hidden="true"><span style="width: min(36%, 420px)" /><span style="width: min(22%, 260px)" /><span style="width: min(10%, 110px)" /></div>
         <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; margin-top: 48px">
           <Logo size={36} />
+          <nav aria-label="Footer"><a class="w-link" href="mailto:halfsun@asteriskcollective.co.uk">Contact</a></nav>
         </div>
         <p class="body-sm" style="margin: 16px 0 0; color: var(--ink-muted); max-width: 60em">Apple Health and Apple Watch are trademarks of Apple Inc. Fitbit is a trademark of Google LLC.</p>
       </footer>
