@@ -34,7 +34,7 @@ You need to give an email address and password only if you create an account. No
 
 We don’t collect your location, contacts, photos, payment details or advertising identifiers. Halfsun doesn’t read anything from Apple Health.
 
-Reminders are set up on your phone. We don’t send them from our servers.
+If you buy Halfsun Plus, Apple takes the payment and we never see your card details. The app asks your iPhone which plan you have and remembers it on your phone. It doesn’t send that to us or save it to your account. Apple gives us sales figures that don’t say who you are. Reminders are set up on your phone. We don’t send them from our servers.
 
 ## 3. Quests about your health
 
@@ -64,7 +64,7 @@ These companies work for us. They may only use your data to provide their servic
 
 **Checking passwords.** When you choose a password, the app checks it against a public list of leaked ones, run by [Have I Been Pwned](https://haveibeenpwned.com/Privacy). The password never leaves your phone. The service gets the first five characters of a scrambled version, which many other passwords share, and your IP address, as any website would.
 
-**Apple** provides the App Store. Its [privacy policy](https://www.apple.com/legal/privacy/) covers what it collects when you download the app.
+**Apple** provides the App Store. Its [privacy policy](https://www.apple.com/legal/privacy/) covers what it collects when you download the app or buy Halfsun Plus.
 
 We don’t sell or rent your data, and we don’t share it with anyone else unless the law requires it, for example because of a court order.
 

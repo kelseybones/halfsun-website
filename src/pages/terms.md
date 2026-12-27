@@ -48,9 +48,19 @@ The quests, notes and treats you write are yours. If you create an account, you 
 
 XP, levels, skies and achievements have no cash value, and can’t be sold or moved to another account.
 
-## 6. Price
+## 6. Price and Halfsun Plus
 
-Halfsun is free to use, with up to five active quests at a time. If we add paid features, you’ll see the price and any extra terms first, and nothing will be charged unless you choose to buy.
+Halfsun is free to use, with up to five active quests at a time. Halfsun Plus is optional and paid for. It has no limit on active quests, and adds Patterns, which shows your best days and the quests that stick.
+
+- **Paying.** You can pay monthly, yearly or once, through the App Store. You’ll see the full price, with any tax, before you pay.
+- **Renewing.** Monthly and yearly plans renew by themselves, at the price you were shown, until you cancel. Paying once never renews.
+- **Cancelling.** You can cancel at any time. Go to Your plan in Settings, or to the subscriptions in your Apple Account. Do it at least a day before the plan renews, or you’ll be charged again. You keep Plus until the end of the time you’ve paid for. Deleting the app or your Halfsun account doesn’t cancel your plan.
+- **Changing your mind.** Apple takes the payments, so it handles refunds. Its [terms](https://www.apple.com/uk/legal/internet-services/itunes/uk/terms.html) let you withdraw from a plan within 14 days of starting it, and again within 14 days of a yearly plan renewing. If you’ve paid once, ask Apple for a refund.
+- **Price rises.** If the price of your plan goes up, you’ll be told at least 30 days before, so you can cancel first.
+- **Your Apple Account.** Plus belongs to the Apple Account that paid for it. On a new iPhone, sign in with the same one. You don’t need a Halfsun account.
+- **If Plus ends.** Your quests, log and history stay. Patterns closes, and you can’t add or resume a quest until you have fewer than five.
+
+If Plus is faulty or isn’t what we described, you have legal rights, and nothing here changes them.
 
 ## 7. Changes and interruptions
 
