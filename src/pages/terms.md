@@ -13,7 +13,7 @@ Last updated: 27 December 2026
 
 Halfsun is made by Asterisk Collective Ltd (“we”, “us”), a company registered in Northern Ireland, number NI746207. Our registered office is 86 Upper Newtownards Road, Belfast BT4 3EN. You can email us at <halfsun@asteriskcollective.co.uk>.
 
-These terms cover the Halfsun app and website. By creating an account you agree to them. Our [privacy policy](https://halfsun.asteriskcollective.co.uk/privacy/) explains what we do with your data.
+These terms cover the Halfsun app and website. By using Halfsun you accept them. Our [privacy policy](https://halfsun.asteriskcollective.co.uk/privacy/) explains what we do with your data.
 
 ## 2. Look after yourself
 
@@ -28,7 +28,8 @@ XP, streaks and levels are for fun. Missing a day is fine. In an emergency, call
 
 ## 3. Your account
 
-- You must be 16 or over.
+- You must be 16 or over, with or without an account.
+- An account is optional. Without one, your quests are only on your phone, so they could be gone if you lose it or delete the app.
 - Use an email address you can get to, because we send codes to it.
 - Keep your password to yourself, and tell us if you think someone else has used your account.
 
@@ -43,7 +44,7 @@ Halfsun is for your own personal use. Please don’t:
 
 ## 5. What belongs to whom
 
-The quests, notes and treats you write are yours. You let us store and process them only so that Halfsun can work for you. The Halfsun name, design and app belong to us, and you may use the app for as long as you follow these terms. Some parts use open source software, which has its own licences.
+The quests, notes and treats you write are yours. If you create an account, you let us store and process them only so that Halfsun can work for you. The Halfsun name, design and app belong to us, and you may use the app for as long as you follow these terms. Some parts use open source software, which has its own licences.
 
 XP, levels, skies and achievements have no cash value, and can’t be sold or moved to another account.
 
@@ -53,13 +54,13 @@ Halfsun is free to use, with up to five active quests at a time. If we add paid 
 
 ## 7. Changes and interruptions
 
-We may improve, change or remove features. Halfsun relies on other services, so we can’t promise it will always be available. The app keeps working on your phone without a signal, and saves to your account when you’re back online.
+We may improve, change or remove features. Halfsun relies on other services, so we can’t promise it will always be available. The app keeps working on your phone without a signal. If you have an account, it saves to it when you’re back online.
 
 If we decide to close Halfsun, we’ll give you reasonable notice where we can, so you can download your data.
 
 ## 8. Ending your account
 
-You can stop at any time with Delete account in Settings. It permanently deletes your quests and progress.
+You can stop at any time. If you have an account, use Delete account in Settings, which permanently deletes your quests and progress. If you don’t, delete the app.
 
 We may suspend or close an account that seriously or repeatedly breaks these terms. We’ll tell you why, unless the law stops us or it would put someone at risk. If you think we’ve got it wrong, email us and we’ll look again.
 
@@ -79,7 +80,7 @@ These terms are between you and us, not Apple. Apple’s [standard licence agree
 
 ## 11. Changes to these terms
 
-We may update these terms, for example when we add a feature or the law changes. If a change matters to you, we’ll email you or tell you in the app before it takes effect. If you don’t agree with it, you can delete your account.
+We may update these terms, for example when we add a feature or the law changes. If a change matters to you, we’ll email you or tell you in the app before it takes effect. If you don’t agree with it, you can stop using Halfsun, and delete your account if you have one.
 
 ## 12. Law and disputes
 

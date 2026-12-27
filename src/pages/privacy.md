@@ -4,7 +4,8 @@ Last updated: 27 December 2026
 
 ## The short version
 
-- We keep what Halfsun needs to work: your email address, your quests and your progress.
+- You can use Halfsun without an account. Your quests then stay on your phone, and we don’t receive them.
+- If you create an account, we keep what it needs to work: your email address, your quests and your progress.
 - We don’t show ads, we don’t use tracking or analytics tools, and we never sell your data.
 - Some quests say something about your health. We only use them to run the app for you.
 - You can download your data, or delete your account and everything in it, in Settings in the app.
@@ -17,6 +18,8 @@ Email us at <halfsun@asteriskcollective.co.uk> about anything in this policy.
 
 ## 2. What we collect in the app
 
+You don’t need an account to use Halfsun. Without one, your quests, progress and choices stay on your phone and we don’t receive them. We only get error reports, and any emails you send us. With an account, we collect everything in this table.
+
 | What | Why |
 | --- | --- |
 | **Your account:** your email address, and your password in scrambled (“hashed”) form that nobody can read. Also the date you agreed to us storing your quests. | To create your account, sign you in, keep it safe and tell you about important changes. |
@@ -27,7 +30,7 @@ Email us at <halfsun@asteriskcollective.co.uk> about anything in this policy.
 | **Error reports:** what went wrong, where in the app’s code, and the app version. We take out emails, web addresses, numbers and quoted text before a report is sent, and it never includes your account details, quests or notes. | To find and fix problems. |
 | **Emails you send us:** your address and what you write. | To answer you. |
 
-You need to give an email address and password to use Halfsun, because your progress is saved to an account. Notes and treats are optional.
+You need to give an email address and password only if you create an account. Notes and treats are optional.
 
 We don’t collect your location, contacts, photos, payment details or advertising identifiers. Halfsun doesn’t read anything from Apple Health.
 
@@ -37,11 +40,11 @@ Reminders are set up on your phone. We don’t send them from our servers.
 
 Quests such as taking medication, going to therapy, sleeping well or not drinking can say something about your health. The law gives that kind of information extra protection. It can also cover beliefs, such as a prayer quest.
 
-We ask for your clear agreement to store it when you create your account. We use it only to show you your quests and progress, and never for advertising or marketing. You can change your mind at any time by deleting your account, or by emailing us to have particular quests erased.
+Without an account, this information stays on your phone. We ask for your clear agreement to store it when you create your account. We use it only to show you your quests and progress, and never for advertising or marketing. You can change your mind at any time by deleting your account, or by emailing us to have particular quests erased.
 
 ## 4. Why we’re allowed to use your data
 
-- **Our contract with you:** your account, quests, progress and choices, because the app can’t work without them.
+- **Our contract with you:** your account, quests, progress and choices, because an account can’t work without them.
 - **Your explicit consent:** anything in your quests and progress that says something about your health or beliefs.
 - **Our legitimate interests:** sign-in records, error reports and answering your emails, so that we can keep Halfsun safe and working and help you.
 - **The law:** telling you about changes to your rights, and dealing with data requests and complaints.
@@ -79,7 +82,9 @@ Your account, quests and progress are stored in the UK. Some of the companies ab
 
 ## 8. What’s kept on your phone
 
-The app keeps a copy of your progress on your phone, so it works without a signal, and a sign-in token, so you stay signed in. Signing out removes the token. It removes the copy too, once your progress has been saved to your account. If you delete your account while signed in on another phone, delete the app from that phone as well.
+Without an account, your quests and progress are only on your phone. Deleting the app deletes them, and we can’t get them back for you. If you create an account or sign in later, they move into your account.
+
+With an account, the app keeps a copy of your progress on your phone, so it works without a signal, and a sign-in token, so you stay signed in. Signing out removes the token. It removes the copy too, once your progress has been saved to your account. If you delete your account while signed in on another phone, delete the app from that phone as well.
 
 Your iPhone’s own backups may include this data. Apple’s settings control those.
 
@@ -102,6 +107,8 @@ You can ask us to:
 - delete your data (or use Delete account in Settings)
 - pass your data on in a common format
 - limit how we use it, or stop using it where we rely on legitimate interests.
+
+Without an account, we don’t have your quests or progress, so we can’t do these things with them. You can still use Download my data, and deleting the app deletes them.
 
 You can also withdraw your consent at any time. That doesn’t affect what we did before.
 
