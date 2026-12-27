@@ -27,6 +27,11 @@ export class App extends Component {
   state = { tries: [false, false, false], week: [1, 1, 0, 1, 1, 0, 1], cat: 'All', menu: false, low: false };
 
   componentDidMount() {
+    document.addEventListener('keydown', (e) => {
+      if (e.key !== 'Escape' || !this.state.menu) return;
+      this.setState({ menu: false });
+      document.querySelector('.w-menu').focus();
+    });
     // The ranks rise once, the first time they scroll into view. They wait below the horizon only if they start off screen.
     const el = document.getElementById('ranks'), still = matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (!still && 'IntersectionObserver' in window && el.getBoundingClientRect().top > innerHeight) {
@@ -40,7 +45,8 @@ export class App extends Component {
     const n = s.tries.filter(Boolean).length, any = n > 0;
     const xp = TRIES.reduce((sum, quest, i) => sum + (s.tries[i] ? quest[2] : 0), 0);
     const sky = n === 3 ? 'light' : 'dark', sunAt = up([0.5, 0.67, 0.84, 1][n]), glint = `scaleX(${[1, 1.12, 1.24, 1.28][n]})`;
-    const again = () => this.setState({ tries: [false, false, false] });
+    // The button goes away once it's pressed, so the keyboard moves to the first quest
+    const again = () => this.setState({ tries: [false, false, false] }, () => document.querySelector('.w-water .em-check').focus({ preventScroll: true }));
     const tries = TRIES.map(([title, kind, xp], i) => ({ title, kind, xp, done: s.tries[i], toggle: (v) => this.setState((o) => ({ tries: o.tries.map((t, j) => (j === i ? v : t)) })) }));
     const dayNote = n === 3 ? 'Full day. That’s 90 XP, with 20 of it for finishing everything.' : any ? `${n} of 3 done, ${xp} XP so far` : '0 of 3 done';
 
@@ -62,7 +68,7 @@ export class App extends Component {
       <div class="em-root" data-theme="light" style="min-height: 100%; overflow-x: clip">
       <a class="w-skip" href="#main">Skip to the main content</a>
       <header id="top" class="w-sky" data-theme={sky} style="border: 0">
-      <div class="w-wrap" style="position: relative; z-index: 2; display: flex; align-items: center; justify-content: space-between; min-height: 88px">
+      <div class="w-wrap" style="position: relative; z-index: 2; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0 12px; min-height: 88px">
         <a href="#top" class="w-link" aria-label="Halfsun, back to the top"><Logo size={36} /></a>
         <nav aria-label="Main" class="w-only-l" style="display: flex; align-items: center; gap: 32px">
           <a class="w-link" href="#how">How it works</a>
@@ -123,7 +129,7 @@ export class App extends Component {
           </div></div>
           <div style="border-top: 1px solid var(--ink); margin: 0 calc(clamp(24px, 4vw, 56px) / -2); padding: 24px calc(clamp(24px, 4vw, 56px) / 2) 0">
             <h3 class="title"><span style="color: var(--ink-muted); font-variant-numeric: tabular-nums">1</span>&ensp;Pick a quest and a length</h3>
-            <p class="body" style="margin: 8px 0 0; line-height: 26px; color: var(--ink-muted); max-width: 30em">Choose from 190, or base your own on one of them. Each lasts 7, 14, 30 or 60 days.</p>
+            <p class="body" style="margin: 8px 0 0; line-height: 1.53; color: var(--ink-muted); max-width: 30em">Choose from 190, or base your own on one of them. Each lasts 7, 14, 30 or 60 days.</p>
           </div>
         </li>
         <li class="w-step">
@@ -140,11 +146,11 @@ export class App extends Component {
           </div></div>
           <div style="border-top: 1px solid var(--ink); margin: 0 calc(clamp(24px, 4vw, 56px) / -2); padding: 24px calc(clamp(24px, 4vw, 56px) / 2) 0">
             <h3 class="title"><span style="color: var(--ink-muted); font-variant-numeric: tabular-nums">2</span>&ensp;Tick it off each day</h3>
-            <p class="body" style="margin: 8px 0 0; line-height: 26px; color: var(--ink-muted); max-width: 30em">Today keeps what’s left at the top. Harder quests earn more XP.</p>
+            <p class="body" style="margin: 8px 0 0; line-height: 1.53; color: var(--ink-muted); max-width: 30em">Today keeps what’s left at the top. Harder quests earn more XP.</p>
           </div>
         </li>
         <li class="w-step">
-          <div class="w-phone" style="height: 512px" aria-hidden="true" inert=""><div class="w-screen">
+          <div class="w-phone w-tall" style="height: 512px" aria-hidden="true" inert=""><div class="w-screen">
             <div style="display: flex; justify-content: center; margin-top: 28px"><SunMark size={72} /></div>
             <div style="text-align: center; margin-top: 24px"><div class="display-lg">Quest complete</div><p class="body" style="margin: 8px 0 0; color: var(--ink-muted); text-wrap: balance">20 minute walk, 7 of 7 days. That’s 140 minutes and 210 XP.</p></div>
             <div style="display: flex; flex-direction: column; gap: 8px; margin-top: 24px">
@@ -159,7 +165,7 @@ export class App extends Component {
           </div></div>
           <div style="border-top: 1px solid var(--ink); margin: 0 calc(clamp(24px, 4vw, 56px) / -2); padding: 24px calc(clamp(24px, 4vw, 56px) / 2) 0">
             <h3 class="title"><span style="color: var(--ink-muted); font-variant-numeric: tabular-nums">3</span>&ensp;Finish it, then step up</h3>
-            <p class="body" style="margin: 8px 0 0; line-height: 26px; color: var(--ink-muted); max-width: 30em">A 20 minute walk becomes 40. Or keep the one you’ve got and go again.</p>
+            <p class="body" style="margin: 8px 0 0; line-height: 1.53; color: var(--ink-muted); max-width: 30em">A 20 minute walk becomes 40. Or keep the one you’ve got and go again.</p>
           </div>
         </li>
       </ol>
@@ -179,7 +185,7 @@ export class App extends Component {
           <div><ListGroup><DayMarks label="20 minute walk" note="Needs 4 to complete" days={marks} /><ListRow label="You keep" value={kept} /></ListGroup></div>
           <div role="status" style="min-height: 92px">
             <p class="display-md">{verdict}</p>
-            <p class="body" style="margin: 8px 0 0; line-height: 26px; color: var(--ink-muted); max-width: 34em">{verdictNote}</p>
+            <p class="body" style="margin: 8px 0 0; line-height: 1.53; color: var(--ink-muted); max-width: 34em">{verdictNote}</p>
           </div>
         </div>
       </div></section>
@@ -208,9 +214,9 @@ export class App extends Component {
       <section class="w-sec" aria-labelledby="quiet-h" style="padding-top: 0"><div class="w-wrap">
         <h2 id="quiet-h" class="w-h2">Nobody’s watching</h2>
         <dl style="margin: 32px 0 0; border-top: 1px solid var(--ink)">
-          <div class="w-fact"><dt class="title">Start without an account</dt><dd class="body" style="margin: 0; line-height: 26px; color: var(--ink-muted)">Sign up when you want your quests to come with you to a new phone.</dd></div>
-          <div class="w-fact"><dt class="title">Health data stays on your phone</dt><dd class="body" style="margin: 0; line-height: 26px; color: var(--ink-muted)">Backups and leaderboards never include it.</dd></div>
-          <div class="w-fact"><dt class="title">Leaderboards are off until you join</dt><dd class="body" style="margin: 0; line-height: 26px; color: var(--ink-muted)">If you do, other people see a made-up name, never yours.</dd></div>
+          <div class="w-fact"><dt class="title">Start without an account</dt><dd class="body" style="margin: 0; line-height: 1.53; color: var(--ink-muted)">Sign up when you want your quests to come with you to a new phone.</dd></div>
+          <div class="w-fact"><dt class="title">Health data stays on your phone</dt><dd class="body" style="margin: 0; line-height: 1.53; color: var(--ink-muted)">Backups and leaderboards never include it.</dd></div>
+          <div class="w-fact"><dt class="title">Leaderboards are off until you join</dt><dd class="body" style="margin: 0; line-height: 1.53; color: var(--ink-muted)">If you do, other people see a made-up name, never yours.</dd></div>
         </dl>
       </div></section>
       <section id="why" class="w-sec em-root" data-theme="dark" aria-labelledby="why-h"><div class="w-wrap w-half">
@@ -221,21 +227,21 @@ export class App extends Component {
         <div>
           <h3 id="why-l" class="subhead" style="color: var(--ink-muted); margin-bottom: 12px">What any app like this has to pay for</h3>
           <dl aria-labelledby="why-l" style="margin: 0; border-top: 1px solid var(--ink)">
-            <div class="w-cost"><dt class="body" style="font-weight: 600; line-height: 26px">With every sale</dt><dd class="body" style="margin: 0; line-height: 26px; color: var(--ink-muted)">App stores keep a share, usually 15% or 30%. VAT comes out of the price too.</dd></div>
-            <div class="w-cost"><dt class="body" style="font-weight: 600; line-height: 26px">Every month</dt><dd class="body" style="margin: 0; line-height: 26px; color: var(--ink-muted)">Servers for things like backups and leaderboards, and a service to send emails such as sign-in codes.</dd></div>
-            <div class="w-cost"><dt class="body" style="font-weight: 600; line-height: 26px">Every year</dt><dd class="body" style="margin: 0; line-height: 26px; color: var(--ink-muted)">Apple’s fee for keeping an app on the App Store, plus data protection, legal advice and bookkeeping.</dd></div>
-            <div class="w-cost"><dt class="body" style="font-weight: 600; line-height: 26px">All the time</dt><dd class="body" style="margin: 0; line-height: 26px; color: var(--ink-muted)">Phones and their software keep changing, so an app needs updates and testing just to keep working. Someone has to fix bugs and answer questions as well.</dd></div>
+            <div class="w-cost"><dt class="body" style="font-weight: 600; line-height: 1.53">With every sale</dt><dd class="body" style="margin: 0; line-height: 1.53; color: var(--ink-muted)">App stores keep a share, usually 15% or 30%. VAT comes out of the price too.</dd></div>
+            <div class="w-cost"><dt class="body" style="font-weight: 600; line-height: 1.53">Every month</dt><dd class="body" style="margin: 0; line-height: 1.53; color: var(--ink-muted)">Servers for things like backups and leaderboards, and a service to send emails such as <span class="w-whole">sign-in</span> codes.</dd></div>
+            <div class="w-cost"><dt class="body" style="font-weight: 600; line-height: 1.53">Every year</dt><dd class="body" style="margin: 0; line-height: 1.53; color: var(--ink-muted)">Apple’s fee for keeping an app on the App Store, plus data protection, legal advice and bookkeeping.</dd></div>
+            <div class="w-cost"><dt class="body" style="font-weight: 600; line-height: 1.53">All the time</dt><dd class="body" style="margin: 0; line-height: 1.53; color: var(--ink-muted)">Phones and their software keep changing, so an app needs updates and testing just to keep working. Someone has to fix bugs and answer questions as well.</dd></div>
           </dl>
         </div>
       </div></section>
       <section id="questions" class="w-sec" aria-labelledby="q-h"><div class="w-wrap w-half">
         <h2 id="q-h" class="w-h2">Questions</h2>
         <div style="border-top: 1px solid var(--line)">
-          <DisclosureRow label="When is it out?"><p class="body" style="margin: 0; padding-right: 32px; line-height: 26px; color: var(--ink-muted); max-width: 34em">There’s no date yet. This page will say when it’s on the App Store.</p></DisclosureRow>
-          <DisclosureRow label="What will it cost?"><p class="body" style="margin: 0; padding-right: 32px; line-height: 26px; color: var(--ink-muted); max-width: 34em">Halfsun is free with up to five quests on the go. Halfsun Plus takes off that limit and adds Patterns, which shows the days and times you get your quests done. It’s £1.99 a month, £14.99 a year or £49.99 once. These are launch prices and will go up later for new customers.</p></DisclosureRow>
-          <DisclosureRow label="Is there an Android version?"><p class="body" style="margin: 0; padding-right: 32px; line-height: 26px; color: var(--ink-muted); max-width: 34em">iPhone comes first. An Android version is planned.</p></DisclosureRow>
-          <DisclosureRow label="What happens after 90 days?"><p class="body" style="margin: 0; padding-right: 32px; line-height: 26px; color: var(--ink-muted); max-width: 34em">That’s the end of a chapter. Your quests and XP carry on into the next one.</p></DisclosureRow>
-          <DisclosureRow label="Can I add my own quests?"><p class="body" style="margin: 0; padding-right: 32px; line-height: 26px; color: var(--ink-muted); max-width: 34em">Yes. Start from the closest one on the list so Halfsun knows what it’s worth, then set your own name, length and time.</p></DisclosureRow>
+          <DisclosureRow label="When is it out?"><p class="body" style="margin: 0; padding-right: 32px; line-height: 1.53; color: var(--ink-muted); max-width: 34em">There’s no date yet. This page will say when it’s on the App Store.</p></DisclosureRow>
+          <DisclosureRow label="What will it cost?"><p class="body" style="margin: 0; padding-right: 32px; line-height: 1.53; color: var(--ink-muted); max-width: 34em">Halfsun is free with up to five quests on the go. Halfsun Plus takes off that limit and adds Patterns, which shows the days and times you get your quests done. It’s £1.99 a month, £14.99 a year or £49.99 once. These are launch prices and will go up later for new customers.</p></DisclosureRow>
+          <DisclosureRow label="Is there an Android version?"><p class="body" style="margin: 0; padding-right: 32px; line-height: 1.53; color: var(--ink-muted); max-width: 34em">iPhone comes first. An Android version is planned.</p></DisclosureRow>
+          <DisclosureRow label="What happens after 90 days?"><p class="body" style="margin: 0; padding-right: 32px; line-height: 1.53; color: var(--ink-muted); max-width: 34em">That’s the end of a chapter. Your quests and XP carry on into the next one.</p></DisclosureRow>
+          <DisclosureRow label="Can I add my own quests?"><p class="body" style="margin: 0; padding-right: 32px; line-height: 1.53; color: var(--ink-muted); max-width: 34em">Yes. Start from the closest one on the list so Halfsun knows what it’s worth, then set your own name, length and time.</p></DisclosureRow>
         </div>
       </div></section>
       <section id="launch" aria-labelledby="launch-h" style="position: relative; overflow: hidden; border-top: 1px solid var(--line); border-bottom: 1px solid var(--ink)">
