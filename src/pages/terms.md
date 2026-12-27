@@ -5,7 +5,7 @@ Last updated: 27 December 2026
 ## The short version
 
 - Halfsun helps you stick with small quests. It isn’t medical advice.
-- You need to be 16 or over.
+- You need to be 16 or over, or 18 to join the leaderboard.
 - What you write is yours. You can delete it, and your account, whenever you like.
 - Nothing here takes away your legal rights as a consumer.
 
@@ -29,7 +29,7 @@ XP, streaks and levels are for fun. Missing a day is fine. In an emergency, call
 
 ## 3. Your account
 
-- You must be 16 or over, with or without an account.
+- You must be 16 or over, with or without an account, and 18 or over to join the leaderboard.
 - An account is optional. Without one, your quests are only on your phone, so they could be gone if you lose it or delete the app.
 - Use an email address you can get to, because we send codes to it.
 - Keep your password to yourself, and tell us if you think someone else has used your account.
@@ -41,7 +41,10 @@ Halfsun is for your own personal use. Please don’t:
 - try to get into other people’s accounts or data
 - try to break, overload or get around the security of the app or website
 - copy, sell or run Halfsun as your own
+- fake XP on the leaderboard, or use it to work out who or where someone is
 - use it for anything illegal.
+
+The leaderboard is optional and just for fun. Everyone logs their own XP, so we can’t promise that scores are right. We may take someone off it if they break these rules.
 
 ## 5. What belongs to whom
 
