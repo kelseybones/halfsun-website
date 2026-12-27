@@ -22,6 +22,7 @@ Quests are ideas for everyday habits. They aren’t medical, fitness or mental h
 - Choose quests that are right for your health and ability, and stop if something hurts or makes you feel unwell.
 - Talk to a doctor before starting new exercise, or changing how you eat or sleep, if you’re pregnant or have a health condition or injury.
 - Follow your doctor’s or pharmacist’s instructions for medication, not the app. Halfsun’s reminders can be late or not arrive, so don’t rely on them for medicine.
+- If you use Apple Health, ticks can be late, missing or wrong, because they depend on what your phone, watch and other apps record. You can always tick or untick a quest yourself.
 - If you drink heavily every day, speak to a doctor before you stop, because stopping suddenly can be dangerous.
 
 XP, streaks and levels are for fun. Missing a day is fine. In an emergency, call 999 or your local emergency number.

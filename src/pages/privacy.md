@@ -8,6 +8,7 @@ Last updated: 27 December 2026
 - If you create an account, we keep what it needs to work: your email address, your quests and your progress.
 - We don’t show ads, we don’t use tracking or analytics tools, and we never sell your data.
 - Some quests say something about your health. We only use them to run the app for you.
+- If you turn on Apple Health, the app reads only what your quests need, to tick them off. That stays on your phone, and we never receive it.
 - You can download your data, or delete your account and everything in it, in Settings in the app.
 
 ## 1. Who we are
@@ -32,7 +33,7 @@ You don’t need an account to use Halfsun. Without one, your quests, progress a
 
 You need to give an email address and password only if you create an account. Notes and treats are optional.
 
-We don’t collect your location, contacts, photos, payment details or advertising identifiers. Halfsun doesn’t read anything from Apple Health.
+We don’t collect your location, contacts, photos, payment details or advertising identifiers. If you turn on Apple Health, what the app reads stays on your phone (section 3).
 
 If you buy Halfsun Plus, Apple takes the payment and we never see your card details. The app asks your iPhone which plan you have and remembers it on your phone. It doesn’t send that to us or save it to your account. Apple gives us sales figures that don’t say who you are. Reminders are set up on your phone. We don’t send them from our servers.
 
@@ -41,6 +42,12 @@ If you buy Halfsun Plus, Apple takes the payment and we never see your card deta
 Quests such as taking medication, going to therapy, sleeping well or not drinking can say something about your health. The law gives that kind of information extra protection. It can also cover beliefs, such as a prayer quest.
 
 Without an account, this information stays on your phone. We ask for your clear agreement to store it when you create your account. We use it only to show you your quests and progress, and never for advertising or marketing. You can change your mind at any time by deleting your account, or by emailing us to have particular quests erased.
+
+**Apple Health.** This is optional, and off until you turn it on. Your iPhone then asks what Halfsun may read. We only ask for what your quests need, which can be steps, workouts, sleep, mindful minutes, water, flights climbed, toothbrushing and time in daylight. The app uses it to tick quests off, or to ask you a question first, such as whether you were with a friend. It never adds or changes anything in Apple Health.
+
+What the app reads stays on your phone. We don’t receive it, the app doesn’t keep a copy, and it’s never used for advertising or marketing. Only the tick is saved, like one you make yourself. Your phone remembers that the tick came from Apple Health, but your account doesn’t. You can turn this off at any time in the app, or in your iPhone’s Settings.
+
+If a Fitbit or another device sends data to Apple Health, that company’s own privacy policy covers what it does with it.
 
 ## 4. Why we’re allowed to use your data
 
