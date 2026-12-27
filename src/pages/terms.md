@@ -1,0 +1,86 @@
+# Terms and conditions
+
+Last updated: 27 December 2026
+
+## The short version
+
+- Halfsun helps you stick with small quests. It isn’t medical advice.
+- You need to be 16 or over.
+- What you write is yours. You can delete it, and your account, whenever you like.
+- Nothing here takes away your legal rights as a consumer.
+
+## 1. About these terms
+
+Halfsun is made by Asterisk Collective Ltd (“we”, “us”), a company registered in Northern Ireland, number NI746207. Our registered office is 86 Upper Newtownards Road, Belfast BT4 3EN. You can email us at <halfsun@asteriskcollective.co.uk>.
+
+These terms cover the Halfsun app and website. By creating an account you agree to them. Our [privacy policy](https://halfsun.asteriskcollective.co.uk/privacy/) explains what we do with your data.
+
+## 2. Look after yourself
+
+Quests are ideas for everyday habits. They aren’t medical, fitness or mental health advice, and not every quest suits everyone.
+
+- Choose quests that are right for your health and ability, and stop if something hurts or makes you feel unwell.
+- Talk to a doctor before starting new exercise, or changing how you eat or sleep, if you’re pregnant or have a health condition or injury.
+- Follow your doctor’s or pharmacist’s instructions for medication, not the app. Halfsun’s reminders can be late or not arrive, so don’t rely on them for medicine.
+- If you drink heavily every day, speak to a doctor before you stop, because stopping suddenly can be dangerous.
+
+XP, streaks and levels are for fun. Missing a day is fine. In an emergency, call 999 or your local emergency number.
+
+## 3. Your account
+
+- You must be 16 or over.
+- Use an email address you can get to, because we send codes to it.
+- Keep your password to yourself, and tell us if you think someone else has used your account.
+
+## 4. Using Halfsun fairly
+
+Halfsun is for your own personal use. Please don’t:
+
+- try to get into other people’s accounts or data
+- try to break, overload or get around the security of the app or website
+- copy, sell or run Halfsun as your own
+- use it for anything illegal.
+
+## 5. What belongs to whom
+
+The quests, notes and treats you write are yours. You let us store and process them only so that Halfsun can work for you. The Halfsun name, design and app belong to us, and you may use the app for as long as you follow these terms. Some parts use open source software, which has its own licences.
+
+XP, levels, skies and achievements have no cash value, and can’t be sold or moved to another account.
+
+## 6. Price
+
+Halfsun is free to use, with up to five active quests at a time. If we add paid features, you’ll see the price and any extra terms first, and nothing will be charged unless you choose to buy.
+
+## 7. Changes and interruptions
+
+We may improve, change or remove features. Halfsun relies on other services, so we can’t promise it will always be available. The app keeps working on your phone without a signal, and saves to your account when you’re back online.
+
+If we decide to close Halfsun, we’ll give you reasonable notice where we can, so you can download your data.
+
+## 8. Ending your account
+
+You can stop at any time with Delete account in Settings. It permanently deletes your quests and progress.
+
+We may suspend or close an account that seriously or repeatedly breaks these terms. We’ll tell you why, unless the law stops us or it would put someone at risk. If you think we’ve got it wrong, email us and we’ll look again.
+
+## 9. Our responsibility to you
+
+We don’t limit our responsibility where the law doesn’t allow it. That includes death or personal injury caused by our negligence, fraud, and your legal rights as a consumer.
+
+Apart from that:
+
+- we’re responsible for loss or damage that is a foreseeable result of us breaking these terms or not using reasonable care and skill
+- we’re not responsible for loss that wasn’t foreseeable or that we didn’t cause
+- Halfsun is for personal use, so we’re not responsible for business losses.
+
+## 10. If you got Halfsun from the App Store
+
+These terms are between you and us, not Apple. Apple’s [standard licence agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) also applies to your copy of the app. We are responsible for Halfsun and for supporting it.
+
+## 11. Changes to these terms
+
+We may update these terms, for example when we add a feature or the law changes. If a change matters to you, we’ll email you or tell you in the app before it takes effect. If you don’t agree with it, you can delete your account.
+
+## 12. Law and disputes
+
+If something goes wrong, please email us first so we can try to put it right. These terms are governed by the law of Northern Ireland. If you live in another part of the UK or another country, you keep the consumer protections of the place where you live, and you can bring a claim in your local courts.

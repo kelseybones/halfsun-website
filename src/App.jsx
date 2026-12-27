@@ -1,4 +1,5 @@
 import { Component } from 'preact';
+import { Footer } from './Footer.jsx';
 
 const { Button, Chip, DayMarks, DisclosureRow, IconButton, ListGroup, ListRow, Logo, QuestRow, SectionLabel, SegmentedControl, Select, StreakLink, SunMark, SunProgress, TextField } = window.Ember;
 
@@ -245,14 +246,7 @@ export class App extends Component {
         <div aria-hidden="true" style="position: relative; height: clamp(136px, 19vw, 272px)"><div class="w-sun" style="inset: auto; left: 50%; top: 0; width: clamp(300px, 46vw, 640px); height: clamp(300px, 46vw, 640px); margin-left: calc(clamp(300px, 46vw, 640px) / -2); transform: translateY(14%)" /></div>
       </section>
       </main>
-      <footer class="w-wrap" style="padding-bottom: 48px">
-        <div class="w-glints" aria-hidden="true"><span style="width: min(36%, 420px)" /><span style="width: min(22%, 260px)" /><span style="width: min(10%, 110px)" /></div>
-        <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; margin-top: 48px">
-          <Logo size={36} />
-          <nav aria-label="Footer"><a class="w-link" href="mailto:halfsun@asteriskcollective.co.uk">Contact</a></nav>
-        </div>
-        <p class="body-sm" style="margin: 16px 0 0; color: var(--ink-muted); max-width: 60em">Apple Health and Apple Watch are trademarks of Apple Inc. Fitbit is a trademark of Google LLC.</p>
-      </footer>
+      <Footer />
       </div>
     );
   }
