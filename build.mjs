@@ -26,6 +26,7 @@ write('index.html', read('index.html').replace('<!-- page -->', home));
 write('404.html', read('404.html').replace('<!-- footer -->', footer));
 
 const PAGES = {
+  support: ['Help and support', 'Answers to common questions about Halfsun, and how to contact us.'],
   privacy: ['Privacy policy', 'What Halfsun collects, why, who else handles it, and how to see or delete it.'],
   terms: ['Terms and conditions', 'The terms for using the Halfsun app and website.'],
 };
