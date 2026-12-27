@@ -208,7 +208,7 @@ export class App extends Component {
       <section class="w-sec" aria-labelledby="quiet-h" style="padding-top: 0"><div class="w-wrap">
         <h2 id="quiet-h" class="w-h2">Nobody’s watching</h2>
         <dl style="margin: 32px 0 0; border-top: 1px solid var(--ink)">
-          <div class="w-fact"><dt class="title">Your account keeps your progress</dt><dd class="body" style="margin: 0; line-height: 26px; color: var(--ink-muted)">You sign up once, and your quests come with you to a new phone.</dd></div>
+          <div class="w-fact"><dt class="title">Start without an account</dt><dd class="body" style="margin: 0; line-height: 26px; color: var(--ink-muted)">Sign up when you want your quests to come with you to a new phone.</dd></div>
           <div class="w-fact"><dt class="title">Health data stays on your phone</dt><dd class="body" style="margin: 0; line-height: 26px; color: var(--ink-muted)">Backups and leaderboards never include it.</dd></div>
           <div class="w-fact"><dt class="title">Leaderboards are off until you join</dt><dd class="body" style="margin: 0; line-height: 26px; color: var(--ink-muted)">If you do, other people see a made-up name, never yours.</dd></div>
         </dl>
